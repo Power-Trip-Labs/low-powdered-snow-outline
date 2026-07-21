@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "no_powdered_snow_outline",
+	"version": "${version}",
+	"name": "Low Powdered Snow Outline",
+	"description": "Simple project that lowers Powdered Snow outline",
+	"authors": [
+		"Power Trip Labs"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/low-powdered-snow-outline",
+		"issues": "https://github.com/Power-Trip-Labs/low-powdered-snow-outline/issues",
+		"sources": "https://github.com/Power-Trip-Labs/low-powdered-snow-outline"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/no_powdered_snow_outline/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"powertrip.npso.NoPowderedSnowOutline"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.10.6",
+		"minecraft": ">=1.17-alpha.20.46.a",
+		"java": ">=16",
+		"fabric": "*"
+	}
+}

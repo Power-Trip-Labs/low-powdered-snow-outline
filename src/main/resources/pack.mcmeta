@@ -1,0 +1,11 @@
+{
+    "pack": {
+        "description": "Simple project that lowers Powdered Snow outline",
+        "pack_format": 7,
+        "min_format": 7,
+        "max_format": [
+            91,
+            0
+        ]
+    }
+}
